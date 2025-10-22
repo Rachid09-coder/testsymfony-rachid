@@ -1,0 +1,19 @@
+<table border="3">
+  <tr>
+    <td>id</td>
+    <td>nom</td>
+    <td>cnss</td>
+    <td>supprimer</td>
+    
+  </tr>
+
+  {% for i in listfaculte %}
+  <tr>
+    <td>{{ i.id }}</td>
+    <td>{{ i.nom }}</td>
+    <td>{{ i.cnss }}</td>
+    <td><a href="{{ path('app_deletefaculte', { id: i.id }) }}">delete</a></td>
+    {#<td><a href="{{ path('app_updateauthors', { id: i.id }) }}">update</a></td>#}
+  </tr>
+  {% endfor %}
+</table>

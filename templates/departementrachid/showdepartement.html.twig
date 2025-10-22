@@ -1,0 +1,19 @@
+<table border="3">
+  <tr>
+    <td>id</td>
+    <td>mat</td>
+    <td>name</td>
+    <td>supprimer</td>
+  </tr>
+
+  {% for i in listdep %}
+  <tr>
+    <td>{{ i.id }}</td>
+    <td>{{ i.mat }}</td>
+    <td>{{ i.name }}</td>
+    <td>
+      <a href="{{ path('app_detaildepartement', { id: i.id }) }}">details</a>
+    </td>
+  </tr>
+  {% endfor %}
+</table>
